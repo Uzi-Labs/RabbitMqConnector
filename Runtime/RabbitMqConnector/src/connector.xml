@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<connectorProvider name="RabbitMqConnector">
+    <connectorFactory className="com.uzi.labs.connector.rabbitmq.RabbitMqConnectorFactory">
+        <properties>
+            <property name="name1" value="value1"/>
+        </properties>
+    </connectorFactory>
+</connectorProvider>
