@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: RabbitMqConnector Plug-in
+Bundle-SymbolicName: RabbitMqConnector; singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Bundle-Vendor: RabbitMqConnector Provider
+Bundle-RequiredExecutionEnvironment: JavaSE-11
+Require-Bundle: com.ibm.etools.mft.api,com.ibm.etools.mft.util.ui,com.ib
+ m.etools.mft.config
+Automatic-Module-Name: RabbitMqConnector
+
