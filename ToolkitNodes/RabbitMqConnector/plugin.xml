@@ -10,6 +10,11 @@
     <extension point="com.ibm.etools.mft.api.nodes"/>
     <!--This is a generated file.-->
     <!--User modifications to this section will not be preserved.-->
+    <!--This is a generated file.-->
+    <!--User modifications to this section will not be preserved.-->
+    <extension point="com.ibm.etools.mft.util.ui.pdHelpContentProviders">
+        <pdHelpContentProvider file="PDHelp.xml"/>
+    </extension>
     <extension point="com.ibm.etools.mft.uri.pluginspace">
         <directory>
             <file encoding="Cp1252" name="com/uzi/labs/connector/rabbitmq/ComIbmEventInput.msgnode"/>

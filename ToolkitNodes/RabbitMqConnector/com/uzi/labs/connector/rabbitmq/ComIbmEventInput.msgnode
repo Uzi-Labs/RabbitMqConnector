@@ -5,8 +5,38 @@
     <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.connectorName" name="connectorName" defaultValueLiteral="RabbitMqConnector">
       <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     </eStructuralFeatures>
-    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.Property1" name="Property1">
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.queueName" name="queueName" lowerBound="1">
       <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.queueType" name="queueType" eType="//%" defaultValueLiteral="CLASSIC"/>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.queueDurable" name="queueDurable" defaultValueLiteral="true">
+      <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.queueExclusive" name="queueExclusive" defaultValueLiteral="false">
+      <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.queueAutoDelete" name="queueAutoDelete" defaultValueLiteral="false">
+      <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.consumerTag" name="consumerTag" lowerBound="1">
+      <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.saslMechanism" name="saslMechanism" eType="//%.1" defaultValueLiteral="PLAIN"/>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.connectionName" name="connectionName" lowerBound="1">
+      <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.requestedHeartbeat" name="requestedHeartbeat" defaultValueLiteral="60">
+      <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.connectionTimeout" name="connectionTimeout" defaultValueLiteral="60">
+      <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.ackMode" name="ackMode" eType="//%.2" defaultValueLiteral="AUTO"/>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.prefetchCount" name="prefetchCount" defaultValueLiteral="1">
+      <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xmi:type="ecore:EAttribute" xmi:id="Property.messageSize" name="messageSize" defaultValueLiteral="64">
+      <eType xmi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
     </eStructuralFeatures>
     <translation xmi:type="utility:TranslatableString" key="ComIbmEventInput" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
     <colorGraphic16 xmi:type="utility:GIFFileGraphic" resourceName="platform:/plugin/RabbitMqConnector/icons/full/obj16/com/uzi/labs/connector/rabbitmq/ComIbmEventInput.gif"/>
@@ -22,10 +52,59 @@
     <propertyOrganizer>
       <propertyDescriptor groupName="Group.Basic" hidden="true" describedAttribute="Property.connectorName">
         <propertyName xmi:type="utility:TranslatableString" key="Property.connectorName" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
-        <propertyDescriptor groupName="Group.Basic" describedAttribute="Property.Property1">
-          <propertyName xmi:type="utility:TranslatableString" key="Property.Property1" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+        <propertyDescriptor groupName="Group.Basic" describedAttribute="Property.queueName">
+          <propertyName xmi:type="utility:TranslatableString" key="Property.queueName" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+          <propertyDescriptor groupName="Group.Basic" describedAttribute="Property.queueType">
+            <propertyName xmi:type="utility:TranslatableString" key="Property.queueType" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+            <propertyDescriptor groupName="Group.Basic" describedAttribute="Property.queueDurable">
+              <propertyName xmi:type="utility:TranslatableString" key="Property.queueDurable" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+              <propertyDescriptor groupName="Group.Basic" describedAttribute="Property.queueExclusive">
+                <propertyName xmi:type="utility:TranslatableString" key="Property.queueExclusive" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                <propertyDescriptor groupName="Group.Basic" describedAttribute="Property.queueAutoDelete">
+                  <propertyName xmi:type="utility:TranslatableString" key="Property.queueAutoDelete" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                  <propertyDescriptor groupName="Group.RabbitMqConnection" describedAttribute="Property.consumerTag">
+                    <propertyName xmi:type="utility:TranslatableString" key="Property.consumerTag" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                    <propertyDescriptor groupName="Group.RabbitMqConnection" describedAttribute="Property.saslMechanism">
+                      <propertyName xmi:type="utility:TranslatableString" key="Property.saslMechanism" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                      <propertyDescriptor groupName="Group.RabbitMqConnection" describedAttribute="Property.connectionName">
+                        <propertyName xmi:type="utility:TranslatableString" key="Property.connectionName" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                        <propertyDescriptor groupName="Group.RabbitMqConnection" describedAttribute="Property.requestedHeartbeat">
+                          <propertyName xmi:type="utility:TranslatableString" key="Property.requestedHeartbeat" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                          <propertyDescriptor groupName="Group.RabbitMqConnection" describedAttribute="Property.connectionTimeout">
+                            <propertyName xmi:type="utility:TranslatableString" key="Property.connectionTimeout" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                            <propertyDescriptor groupName="Group.RabbitMqConnection" describedAttribute="Property.ackMode">
+                              <propertyName xmi:type="utility:TranslatableString" key="Property.ackMode" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                              <propertyDescriptor groupName="Group.RabbitMqConnection" describedAttribute="Property.prefetchCount">
+                                <propertyName xmi:type="utility:TranslatableString" key="Property.prefetchCount" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                                <propertyDescriptor groupName="Group.RabbitMqConnection" describedAttribute="Property.messageSize">
+                                  <propertyName xmi:type="utility:TranslatableString" key="Property.messageSize" bundleName="com/uzi/labs/connector/rabbitmq/ComIbmEventInput" pluginId="RabbitMqConnector"/>
+                                </propertyDescriptor>
+                              </propertyDescriptor>
+                            </propertyDescriptor>
+                          </propertyDescriptor>
+                        </propertyDescriptor>
+                      </propertyDescriptor>
+                    </propertyDescriptor>
+                  </propertyDescriptor>
+                </propertyDescriptor>
+              </propertyDescriptor>
+            </propertyDescriptor>
+          </propertyDescriptor>
         </propertyDescriptor>
       </propertyDescriptor>
     </propertyOrganizer>
+  </eClassifiers>
+  <eClassifiers xmi:type="ecore:EEnum">
+    <eLiterals xmi:id="queueType.CLASSIC" name="CLASSIC"/>
+    <eLiterals xmi:id="queueType.QUORUM" name="QUORUM" value="1"/>
+    <eLiterals xmi:id="queueType.STREAM" name="STREAM" value="2"/>
+  </eClassifiers>
+  <eClassifiers xmi:type="ecore:EEnum">
+    <eLiterals xmi:id="saslMechanism.PLAIN" name="PLAIN"/>
+    <eLiterals xmi:id="saslMechanism.EXTERNAL" name="EXTERNAL" value="1"/>
+  </eClassifiers>
+  <eClassifiers xmi:type="ecore:EEnum">
+    <eLiterals xmi:id="ackMode.AUTO" name="AUTO"/>
+    <eLiterals xmi:id="ackMode.MANUAL" name="MANUAL" value="1"/>
   </eClassifiers>
 </ecore:EPackage>
